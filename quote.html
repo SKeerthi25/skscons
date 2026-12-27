@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get a Free Quote | SKS CONS LTD — East Kilbride &amp; Glasgow</title>
+  <meta name="description" content="Request a free, no-obligation quote for plumbing, non-gas heating, ventilation or air conditioning in East Kilbride and Glasgow from SKS CONS LTD.">
+  <link rel="canonical" href="https://www.skscons.co.uk/quote.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Get a Free Quote</span>
+        </nav>
+        <h1>Get a Free Quote</h1>
+        <p class="lead">Tell us about your project in four quick steps. We aim to reply promptly to all East Kilbride and Glasgow enquiries.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:820px;">
+        <div class="form-card">
+          <div class="stepper" aria-label="Quote form progress">
+            <div class="stepper__item is-active">1. Service</div>
+            <div class="stepper__item">2. Property</div>
+            <div class="stepper__item">3. Details</div>
+            <div class="stepper__item">4. Contact</div>
+          </div>
+
+          <div id="quote-status" aria-live="polite"></div>
+
+          <form id="quote-form" enctype="multipart/form-data" novalidate>
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="q-website">Leave this field blank</label>
+              <input type="text" id="q-website" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- Step 1: Service -->
+            <div class="quote-step">
+              <h2>Step 1: What service do you need?</h2>
+              <div class="option-grid">
+                <div class="option-tile">
+                  <input type="radio" id="srv-plumbing" name="service" value="Plumbing">
+                  <label for="srv-plumbing">Plumbing<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Pipework, bathrooms, leaks</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="srv-heating" name="service" value="Heating (Non-Gas)">
+                  <label for="srv-heating">Heating Systems<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Radiators, electric, UFH</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="srv-ac" name="service" value="Air Conditioning">
+                  <label for="srv-ac">Air Conditioning<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Cooling &amp; climate units</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="srv-vent" name="service" value="Ventilation">
+                  <label for="srv-vent">Ventilation<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Extractors, PIV, MVHR</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="srv-maint" name="service" value="Maintenance & Repairs">
+                  <label for="srv-maint">Maintenance &amp; Repairs<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Faults &amp; servicing</span></label>
+                </div>
+              </div>
+              <div style="margin-top:24px; display:flex; justify-content:flex-end;">
+                <button type="button" class="btn btn--primary" data-next>Next: Property Type &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Step 2: Property Type -->
+            <div class="quote-step" hidden>
+              <h2>Step 2: What type of property is it?</h2>
+              <div class="option-grid">
+                <div class="option-tile">
+                  <input type="radio" id="prop-home" name="property_type" value="Homeowner Residence">
+                  <label for="prop-home">Homeowner<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">House, flat or bungalow</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="prop-landlord" name="property_type" value="Landlord / Rental Property">
+                  <label for="prop-landlord">Landlord / Letting<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Managed rental property</span></label>
+                </div>
+                <div class="option-tile">
+                  <input type="radio" id="prop-comm" name="property_type" value="Commercial Premises">
+                  <label for="prop-comm">Commercial<span style="font-weight:400; font-size:0.85rem; color:var(--slate-600);">Office, retail or workspace</span></label>
+                </div>
+              </div>
+              <div style="margin-top:24px; display:flex; justify-content:space-between; gap:12px;">
+                <button type="button" class="btn btn--outline-dark" data-prev>&larr; Back</button>
+                <button type="button" class="btn btn--primary" data-next>Next: Job Details &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Details & Photo Upload -->
+            <div class="quote-step" hidden>
+              <h2>Step 3: Job details &amp; optional photos</h2>
+              <div class="form-group">
+                <label for="q-postcode" class="form-label">Postcode / Area *</label>
+                <input type="text" id="q-postcode" name="postcode" class="form-control" placeholder="e.g. G75 9JR or East Kilbride" required>
+                <div class="form-error" id="q-postcode-error"></div>
+              </div>
+              <div class="form-group">
+                <label for="q-details" class="form-label">Describe the work required *</label>
+                <textarea id="q-details" name="details" class="form-control" placeholder="Tell us what you need installed or repaired, preferred timescale, etc." required></textarea>
+                <div class="form-error" id="q-details-error"></div>
+              </div>
+              <div class="form-group">
+                <label for="q-photos" class="form-label">Upload Photos (optional, up to 4 images, max 5MB each)</label>
+                <input type="file" id="q-photos" name="attachment" class="form-control" accept="image/*" multiple style="padding-top:10px;">
+                <p class="form-hint">Helpful for seeing pipework, radiator locations or outdoor wall space.</p>
+                <div id="photo-preview"></div>
+              </div>
+              <div style="margin-top:24px; display:flex; justify-content:space-between; gap:12px;">
+                <button type="button" class="btn btn--outline-dark" data-prev>&larr; Back</button>
+                <button type="button" class="btn btn--primary" data-next>Next: Contact Info &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Step 4: Contact Info & GDPR -->
+            <div class="quote-step" hidden>
+              <h2>Step 4: Your contact details</h2>
+              <div class="form-group">
+                <label for="q-name" class="form-label">Full Name *</label>
+                <input type="text" id="q-name" name="name" class="form-control" autocomplete="name" required>
+                <div class="form-error" id="q-name-error"></div>
+              </div>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="q-phone" class="form-label">Phone / WhatsApp Number *</label>
+                  <input type="tel" id="q-phone" name="phone" class="form-control" autocomplete="tel" placeholder="07918 024964" required>
+                  <div class="form-error" id="q-phone-error"></div>
+                </div>
+                <div class="form-group">
+                  <label for="q-email" class="form-label">Email Address *</label>
+                  <input type="email" id="q-email" name="email" class="form-control" autocomplete="email" required>
+                  <div class="form-error" id="q-email-error"></div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="q-gdpr" name="gdpr_consent" value="Accepted" required>
+                  <span>I consent to SKS CONS LTD storing and using my details to respond to this quote enquiry in accordance with the <a href="privacy-policy.html">Privacy Policy</a> (UK GDPR). *</span>
+                </label>
+                <div class="form-error" id="q-gdpr-error"></div>
+              </div>
+              <div style="margin-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+                <button type="button" class="btn btn--outline-dark" data-prev>&larr; Back</button>
+                <button type="submit" class="btn btn--primary">Submit Free Quote Request</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+</body>
+</html>
